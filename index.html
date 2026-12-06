@@ -1,1 +1,163 @@
-<h1>Hello World Wide Web!</h1>
+<!DOCTYPE html>
+<html lang="EN=CA">
+  <head>
+    <meta charset="UTF-8">
+    <title>HSR Astral Express Site</title>
+    <!--style stuff and links come here -->
+    <!--replace background colour with image-->
+   
+    <style>
+    
+      .tabs {
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 1440px;
+        margin: 120px ;
+      }
+      
+      .tabs input[type="radio"] {
+        display: none; 
+      }
+      
+      .tabs label{
+        padding: 20px;
+        background-color: #e1e1e1;
+        border-top-left-radius: 20%;
+        border-top-right-radius: 20%;
+        width: 75px;
+        text-align: center;
+      }
+      
+      .tabs .content {
+       background-color: #d1d1d1;
+        order: 1;
+        display: none;
+      }
+      
+      .tabs input[type="radio"]:checked + label + .content {
+        display: block;
+      }
+    
+      .tabs input[type="radio"]:checked + label {
+        background-color: #aaaaaa;
+      }
+      
+      
+      
+      header {
+        position: sticky;
+        top: 0;
+        display: grid;
+        background-color: #262626;
+        width: 1440px;
+        height: 75px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        z-index: 10;
+
+        grid-template-columns: 120px 150px 450px 200px 200px 200px 120px;
+      align-content: center;
+       
+       color: #e1e1e1;
+       font-size: 1.5em;
+       text-align: center;
+      }
+      #space {
+        grid-area: 1/1/span 1/span 1;
+      }
+      #logo {
+        grid-area: 1/2/span 1/span 1;
+        width: 175px;
+      }
+      
+      #crew {
+        grid-area: 1/4/span 1/span 1;
+        border: 1px solid #ffffff;
+        align-content: center;
+        padding: 0px;
+      }
+      
+      #mission {
+        grid-area: 1/5/span 1/span 1;
+        align-content: center;
+      }
+      
+      #travels {
+        grid-area: 1/6/span 1/span 1;
+        align-content: center;
+      }
+      
+      img {
+        width: 100%
+      }
+    </style>
+    
+  
+  </head>
+  
+  <body>
+   
+    <header>
+      <a href="index.html">
+      <div id="logo">
+        <img src="logo.png" alt="description of image"></div>
+      </a>
+       
+      <div id="space"> </div>
+      <div id="Crew">
+       <a href="crew.html">Meet the Crew</a>
+      </div>
+      
+      <div id="Mission">
+        <p>Mission</p>
+      </div>
+      
+      <div id="Travels">
+        <p>Travels</p>
+      </div>
+    </header>
+    
+    
+    
+  <div class="tabs">
+    <input type="radio" id="Himeko" name="tabs" checked="checked">
+    <label for="Himeko">Himeko</label>
+    <div class="content">
+    <h2>Himeko-Navigator</h2>
+     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+
+    
+    <input type="radio" id="Welt-Yang" name="tabs">
+    <label for="Welt-Yang">Welt Yang</label>
+    <div class="content">
+    <h2>Welt Yang</h2>
+     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+    
+    <input type="radio" id="March7" name="tabs">
+    <label for="March7">March 7</label>
+    <div class="content">
+    <h2>March 7</h2>
+     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+    
+    <input type="radio" id="DanHeng" name="tabs">
+    <label for="DanHeng">Dan Heng</label>
+    <div class="content">
+    <h2>Dan Heng</h2>
+     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+    
+    <input type="radio" id="Sunday" name="tabs">
+    <label for="Sunday">Sunday</label>
+    <div class="content">
+    <h2>Sunday</h2>
+     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+    
+    <input type="radio" id="Caelus-Stelle" name="tabs">
+    <label for="Caelus-Stelle">Caelus/Stelle</label>
+    <div class="content">
+    <h2>Caelus/Stelle</h2>
+     lorem ipsum dolor sit amet consectetur adipiscing elit deserunt consectetur enim aute quos occaecat est sunt in tempore cumque laboris velit quos voluptatum officia excepturi pariatur eu cumque laborum facilis dolore minus qui omnis et imperdiet in fugiat excepteur odio animi ipsum nam culpa praesentium voluptate officia est ipsum dolore</div>
+  </div>
+  <!--"selectable tabs" creative with tutorial by iEatWebsites (https://www.youtube.com/watch?v=oLqdy95LZSw)-->
+    
+  </body>
+</html>

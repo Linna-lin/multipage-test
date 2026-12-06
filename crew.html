@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="EN=CA">
+  <head>
+    <meta charset="UTF-8">
+    <title>HSR Astral Express Site</title>
+    <!--style stuff and links come here -->
+    <!--replace background colour with image-->
+    <style>
+      body {
+        width: 1440px;
+        background-image: url("website-background.png");
+        background-attachment: fixed;
+        background-size: cover;
+       /* padding-left: 120px;
+        padding-right: 120px;*/
+        margin: 0px;
+      }
+      
+      h1 {
+        color: #ffffff;
+      }
+      
+      h3 {
+        font-size: 2em;
+        color: #ffffff;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        display: inline-block;
+        background-color: #262626;
+        width: 1440px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        z-index: 10;
+
+      }
+      
+      footer {
+        background-color: #262626;
+        padding: 20px;
+      }
+      img {
+        width: 100%;
+      }
+      
+     
+      .content {
+        margin: 120px;
+        
+      }
+      
+      #bigtext {
+      text-align: center;
+        margin: 120px;
+        font-size: 2em;
+      }
+      
+      .imgleft{
+        left: 0px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        margin-right: 120px;
+        display: grid;
+        grid-template-columns: 66% 33%;
+        gap: 1%;
+        
+      }
+      
+      .imgright{
+        /*float: right;*/
+        margin-left: 120px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        display: grid;
+        grid-template-columns: 33% 66%;
+        gap: 1%;
+
+      }
+      
+      .mask-left {
+        
+        mask-image: linear-gradient(to right, rgba(0, 0, 0, 1), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 0));
+        z-index: 1;
+      }
+      
+       .mask-right {
+        
+        mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 1));
+        z-index: 1;
+      }
+      
+      .meet-the-crew {
+        background-color: #262626;
+        height: 490px;
+        border-top: 10px solid #c0ad7e;
+        border-bottom: 10px solid #c0ad7e;
+        display: grid;
+        grid-template-columns: 120px 400px 400px 120px;
+      }
+      
+      .crew-text {
+        grid-area: 1/2/span 1/span 2;
+        z-index: 1;
+        color: #ffffff;
+        font-size: 2em;
+        margin-top: 50px;
+      }
+      
+      .twosidefade {
+        mask-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 1),  rgba(0, 0, 0, 0));
+        height: 490px;
+        grid-area: 1/2/span 1/ span 4;
+      }
+      
+     
+    </style>
+  </head>
+  
+  
+  
+  
+  <body>
+    <header>
+      <h1>Astral express</h1>
+    </header>
+    <a href="index.html">homepage</a>
+  </body>
+</html>
