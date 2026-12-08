@@ -88,6 +88,22 @@
       img {
         width: 100%
       }
+      
+      .carousel {
+        display: flex;
+        gap: 10px;
+        overflow-x: auto;
+      }
+      
+      .carousel::-webkit-scrollbar {
+        display: none;
+      }
+      
+      .frame {
+        height: 1000px;
+        align-content: center;
+      }
+      
     </style>
     
   
@@ -155,5 +171,26 @@
   </div>
   <!--"selectable tabs" creative with tutorial by iEatWebsites (https://www.youtube.com/watch?v=oLqdy95LZSw)-->
     
+
+    <div class="carousel">
+    <div class="frame">
+      <img src="belobog1.png" alt="description of image">
+      </div>
+      <div class="frame">
+      <img src="belobog2.png" alt="description of image">
+      </div>
+      <div class="frame">
+      <img src="belobog3.png" alt="description of image">
+      </div>
+      <div class="frame">
+      <img src="belobog1.png" alt="description of image">
+      </div>
+      <div class="frame">
+      <img src="belobog2.png" alt="description of image">
+      </div>
+      <div class="frame">
+      <img src="belobog3.png" alt="description of image">
+      </div>
+    </div>
   </body>
 </html>
